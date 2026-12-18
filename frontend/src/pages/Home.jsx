@@ -1,11 +1,15 @@
 import Hero from "../components/Hero";
+import EditorialQuotes from "../components/EditorialQuotes";
 import LatestBlogs from "../components/LatestBlogs";
+
 const Home = () => {
   return (
-    <div>
+    <>
       <Hero />
+      <EditorialQuotes />
       <LatestBlogs />
-    </div>
+    </>
   );
 };
+
 export default Home;
